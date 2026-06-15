@@ -272,7 +272,6 @@ class DIP_NO_EXPORT Timer {
       /// \brief Records the current time as the stop time for the timer.
       void Stop() {
          endCpu_ = clock();
-         endWall_ = std::chrono::steady_clock::now();
       }
 
       /// \brief Returns the CPU time in seconds elapsed in between the creation of the timer (or the last call
